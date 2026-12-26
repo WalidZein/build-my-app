@@ -1,0 +1,43 @@
+# Build it
+
+## Before the first piece
+
+1. List what is missing on the computer, what each program is for and what it changes. Install after they agree.
+2. Start `git` in the folder, even though nothing is online yet. Save a version after each working piece, so you can always go back.
+3. **Test risky connections first.** If the app depends on another service, prove the hardest part with one tiny real test before you build around it. If it fails, go back to the verdict and offer the change.
+4. Give them their first job if there is one, so they are useful while you work.
+
+## Choices you make for them
+
+- One responsive web app, designed for the phone first and working on a computer. It can be added to the home screen: a manifest, an icon, a proper name.
+- Boring, popular tools with few parts. Prefer what you can test and what will still work in two years.
+- **Laptop home:** one Node server and one SQLite file. The server listens on `127.0.0.1` only.
+- **Cloud home:** an app Vercel can host, with Supabase for the data and the login. They create the Supabase account now, because the database is a risky connection. Turn on Row Level Security for every table when you create it.
+- Keep real information in the database, never only in the browser. Browsers can delete it.
+- Arabic must read right to left, with numbers and mixed English in the correct order.
+
+## The loop
+
+Build the smallest version of the one main thing first, with sample information. Show it as soon as it opens. Then add one piece at a time:
+
+1. **Build** one piece.
+2. **Test** it with a second agent that did not build it. Use a subagent if your app has them. If not, do a separate test pass yourself and say so.
+3. **Fix** what it found, and test again.
+4. **Save** a version, tick the piece on `plan.html`, and show them.
+
+Stop after three rounds on one piece. Show them what still fails and give them two choices: a simpler version, or leaving it for later. This protects their plan's usage limits.
+
+**What to tell the tester:** the plan, the address of the running app and what this piece should do. Not how you built it, and not that you think it works. Ask it to use the app in a real browser like the person would:
+- at phone size and at computer size
+- finish the main task from start to end
+- enter wrong, empty, very long and Arabic text
+- close the app, open it again and check that nothing was lost
+- report each problem with the steps to repeat it and a screenshot
+
+Keep a small set of automatic tests for the parts that handle money, dates or deleting, and run them before each save.
+
+## Done when
+
+- The main task works from start to end with their own real information.
+- The tester has no serious problem left.
+- They have used it themselves and said yes. Remove the sample information after asking.
