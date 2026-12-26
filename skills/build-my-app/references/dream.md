@@ -18,6 +18,17 @@ Start from what they wrote. Work out which case it is. The prompt comes from a p
 **No idea yet**
 - Ask what they pay for each month, or which small task annoys them every week. Offer three ideas that fit the answer.
 
+**Before you say no**
+
+"There is no official way" is not the same as "it can't be done". Before you tell them that something is impossible, blocked or unreliable, at any stage:
+1. **Name the job without the product.** For example, "get the video file from a link", not "use the platform's API".
+2. **Look for a tool that already does it.** Search the web and GitHub for open-source programs, libraries and command-line tools, and for how similar apps do it. Use several different searches. Many jobs have a well-known one: `yt-dlp` gets videos, sound and subtitles from links on many sites, `ffmpeg` converts video and sound, Whisper turns speech into text, Tesseract reads text in pictures, Playwright uses a website like a person.
+3. **Check that it is alive:** recent updates, and what its open issues say about this exact site.
+4. **Try it once** with one real example, on the computer where the app will live. A site can block a cloud server and still work from a home laptop, so a failure in one place is not an answer for both. This can also be a reason to choose the laptop.
+5. **Check the rules** of the service, as in the verdict below. Use these tools only for things they can already open. Do not get past a paywall, copy protection or a block.
+
+Then answer with what you searched, what you tried and what happened. If it still fails, offer the closest thing that works.
+
 ## 2. Interview
 
 One question at a time, with a recommended answer. Each answer decides the next question. Most small apps need 6 to 10 questions. Ask more only when an answer opens something you cannot safely decide. Stop when you could describe a normal day with the app and they would say "exactly".
@@ -27,13 +38,14 @@ Cover these, skipping what you already know:
 1. The one thing the app must do. What do they open it for most often?
 2. Who uses it: only them, or family too?
 3. Which phone and computers do they have?
-4. Which country are they in? Ask this early if the app needs an outside service, and say why: "Some services are not offered in every country, so this tells me which ones you can use."
-5. What information goes in, and how: typing, photo, a file, another service?
-6. Must it do something while nobody is looking at it, such as a reminder?
-7. Must it work outside the house, or without internet?
-8. How private is the information?
-9. What do they pay now, and when does it renew? Only if they are replacing an app.
-10. What should the app be called, and what is its icon? Ask this early, because it makes the app theirs.
+4. If the app needs AI of its own, such as reading photos or summarising: which AI do they already pay for, Claude or ChatGPT? You can often tell from the app you are running in, so confirm it instead of asking.
+5. Which country are they in? Ask this early if the app needs an outside service, and say why: "Some services are not offered in every country, so this tells me which ones you can use."
+6. What information goes in, and how: typing, photo, a file, another service?
+7. Must it do something while nobody is looking at it, such as a reminder?
+8. Must it work outside the house, or without internet?
+9. How private is the information?
+10. What do they pay now, and when does it renew? Only if they are replacing an app.
+11. What should the app be called, and what is its icon? Ask this early, because it makes the app theirs.
 
 Everything beyond the one main thing goes on a "Next" list. Say so kindly.
 
@@ -54,7 +66,20 @@ Give this before they create any account. Check facts on official pages first.
 2. Typing or photographing the information. Often this is ten seconds a day.
 3. Reading the pages through their own signed-in browser. Only what they can already see, slowly. First read the service's rules. If the rules forbid it or their account could be restricted, say so plainly and let them decide. Stop at a CAPTCHA or a block. Never work around it. This suits the laptop path. It breaks when the site changes, so tell them that too.
 
-**When the app needs an outside service**, such as an AI that reads photos or a map:
+**When the app needs AI of its own**, start with what they already pay for:
+
+| | Good for | Know this |
+|---|---|---|
+| **Their Claude or ChatGPT plan** | Laptop home, and only they use the app | No extra bill. It uses the same limits as their chats, so heavy use can leave less for them |
+| **A free AI key**, such as Google Gemini | Cloud home, or more than one person | Has daily limits. The company may use what they send. Check the country and the rules |
+| **A paid AI key** | Cloud home, private information or heavy use | Costs a little for each use |
+| **An AI on the laptop itself** | Very private information, on a strong computer | Free, slower and often less accurate |
+
+Laptop home and only one user: offer their own plan first. Compare the options for their real use, for example five photos a day, and let them choose. How to connect it is in [build.md](build.md).
+
+Before you offer their plan, read the current official rules. When this was written (December 2026), Anthropic said that `claude -p` and the Agent SDK count against the plan's limits when signed in with it, and that products made for other people must use an API key. OpenAI let `codex exec` use the ChatGPT sign-in, but recommended API keys for automation. Neither had a clear sentence about a personal app with one user. Tell them this in one line, and that the rules can change. **Never use their plan for an app that other people use, or put their sign-in on a cloud server.**
+
+**When the app needs any outside service**, including an AI key or a map:
 1. Check the official pages for the price, the free limits, the countries, what happens to their information, and whether the rules allow this kind of app.
 2. Show the free option first. Then show a paid one, and one that runs on their own computer if it is realistic. For each, give the cost each month for their real use, any payment to start, and what happens to their information, in one line each.
 3. Recommend the free option when its rules allow the app and the information is not sensitive. Recommend the paid one only with a clear reason. If the rules are unclear, say so.

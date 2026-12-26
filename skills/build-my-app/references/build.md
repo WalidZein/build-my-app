@@ -12,6 +12,12 @@
 - One responsive web app, designed for the phone first and working on a computer. It can be added to the home screen: a manifest, an icon, a proper name.
 - Boring, popular tools with few parts. Prefer what you can test and what will still work in two years.
 - **Laptop home:** one Node server and one SQLite file. The server listens on `127.0.0.1` only.
+- **AI through their own plan (laptop home, one user):** the server on the laptop runs the AI program they are already signed in to, `claude -p` or `codex exec`, and reads its answer.
+  - Put all AI calls in one small file, so that changing to an API key later is a small change.
+  - Treat every photo and text as untrusted. Give the AI no tools, no project files and no permission to change anything. Claude: `--tools ""`, with the picture sent as `stream-json` input. Codex: `--ephemeral -s read-only -i <picture>`, started in an empty folder. Check the current options with `--help`.
+  - Make sure no API key is set for that program, or it may bill the key instead of using the plan.
+  - Ask for a fixed answer format and check it before you save it. Do one request at a time, with a time limit, and show a kind message with a manual way to continue when the plan's limit is reached.
+  - The laptop where the app lives must be signed in too. Test it there after the move and after a restart.
 - **Cloud home:** an app Vercel can host, with Supabase for the data and the login. They create the Supabase account now, because the database is a risky connection. Turn on Row Level Security for every table when you create it.
 - Keep real information in the database, never only in the browser. Browsers can delete it.
 - Arabic must read right to left, with numbers and mixed English in the correct order.
