@@ -18,14 +18,20 @@
 
 ## The loop
 
-Build the smallest version of the one main thing first, with sample information. Show it as soon as it opens. Then add one piece at a time:
+**Show them something early.** Build the smallest version of the one main thing first, with sample information. Check that it opens and that the main task works once, then show it straight away, **before** the second agent tests it. Say: "This is an early look. It still has mistakes, and I am testing it now." Tell them roughly how long the testing may take, and let them play with it while they wait.
+
+**Laptop home: try it on their phone now.** After the first piece has been tested, offer to open it on their phone. Do "Reach it from the phone" in [home-laptop.md](home-laptop.md) on this computer, with sample information. It is the most fun moment, and it finds problems that a computer cannot, such as the camera. Tell them the app opens only while this computer is awake, and that this address changes when the app moves to the old laptop.
+
+**Cloud home:** show it at phone size on the computer. The phone comes when the app is online behind its login.
+
+Then add one piece at a time:
 
 1. **Build** one piece.
 2. **Test** it with a second agent that did not build it. Use a subagent if your app has them. If not, do a separate test pass yourself and say so.
 3. **Fix** what it found, and test again.
 4. **Save** a version, tick the piece on `plan.html`, and show them.
 
-Stop after three rounds on one piece. Show them what still fails and give them two choices: a simpler version, or leaving it for later. This protects their plan's usage limits.
+Stop after three rounds on one piece. Show them what still fails and give them the choices: a simpler version, leaving it for later, or asking Walid (see "Reaching Walid" in [SKILL.md](../SKILL.md)). This protects their plan's usage limits.
 
 **What to tell the tester:** the plan, the address of the running app and what this piece should do. Not how you built it, and not that you think it works. Ask it to use the app in a real browser like the person would:
 - at phone size and at computer size

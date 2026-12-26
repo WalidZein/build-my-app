@@ -28,3 +28,5 @@ Make `done.html`, a card they can keep or share. Show the app's name, icon and a
 - **They built an idea:** "I built this", the app's name and how many days it took.
 
 Then remind them of the five ideas they used: research, plan, compare and mix, build and test in a loop, and learn from real use. Ask which item from "Next" they want first.
+
+Last, invite them once to tell Walid how it went: what they built, what was fun and what was confusing. Follow "Reaching Walid" in [SKILL.md](../SKILL.md). They may share `done.html` if they want to.

@@ -8,9 +8,9 @@ idea.value=get('idea')||'';
 function draw(){
   document.querySelectorAll('[data-set]').forEach(g=>g.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',R.dataset[g.dataset.set]===b.dataset.v)));
   document.querySelectorAll('[data-t]').forEach(b=>b.classList.toggle('on',b.dataset.t===idea.value));
-  const s=START[R.dataset.start],h=HOME[R.dataset.home],slot=document.createElement('span');
+  const s=START[R.dataset.start]||['','','[choose what you will build in step 1] '],h=HOME[R.dataset.home],slot=document.createElement('span');
   $('#ideaLabel').textContent=s[0];idea.placeholder=s[1];$('#pname').textContent=h[0];
-  slot.className='slot';slot.textContent=idea.value.trim()||'[write it here]';
+  slot.className='slot';slot.textContent=R.dataset.start?idea.value.trim()||'[write it here]':'';
   $('#main').replaceChildren(`I want to build my own web app. I am not technical, so explain things simply and talk to me in my language.
 
 ${s[2]}`,slot,`
@@ -28,6 +28,10 @@ document.addEventListener('click',async e=>{
   const g=b.closest('[data-set]');
   if(g){R.dataset[g.dataset.set]=b.dataset.v;put(g.dataset.set,b.dataset.v);draw()}
   if(b.dataset.t){idea.value=b.dataset.t;put('idea',idea.value);draw()}
+  if(b.dataset.copy==='main'&&!R.dataset.start){
+    b.textContent='Choose in step 1 first';clearTimeout(b.timer);b.timer=setTimeout(()=>b.textContent='Copy',2600);
+    $('[data-set=start]').scrollIntoView({block:'center'});return;
+  }
   if(b.dataset.copy){
     const p=document.getElementById(b.dataset.copy);let ok=true;
     try{await navigator.clipboard.writeText(p.textContent)}catch{ok=oldCopy(p.textContent)}

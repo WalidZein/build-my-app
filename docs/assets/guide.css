@@ -18,7 +18,7 @@ img{display:block;max-width:100%;height:auto}
 ul{padding-inline-start:1.2em}li{margin:6px 0}li::marker{color:var(--ice)}
 .mut{color:var(--ink-3);font-size:15.5px}
 [data-if]{display:none}
-[data-app=claude] [data-if~=claude],[data-app=gpt] [data-if~=gpt],[data-home=laptop] [data-if~=laptop],[data-home=cloud] [data-if~=cloud],[data-start=ideas] [data-if~=ideas]{display:revert}
+[data-app=claude] [data-if~=claude],[data-app=gpt] [data-if~=gpt],[data-home=laptop] [data-if~=laptop],[data-home=cloud] [data-if~=cloud],[data-start=ideas] [data-if~=ideas],[data-start=idea] [data-if~=idea],[data-start=pay] [data-if~=pay],:root:not([data-start]) [data-if~=none]{display:revert}
 
 /* a sheet of light: flat, see-through, scan lines, a hairline edge */
 .sheet{border:1.5px solid color-mix(in srgb,var(--t) 78%,transparent);border-radius:22px;

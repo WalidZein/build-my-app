@@ -4,7 +4,7 @@ The goal is one plan you both understand the same way.
 
 ## 1. Research
 
-Start from what they wrote. Work out which case it is.
+Start from what they wrote. Work out which case it is. The prompt comes from a page with buttons, so its first words can be wrong. If it says they pay for an app but describes an idea, or the other way round, follow the description, and check it in your first question.
 
 **An app they pay for**
 - Ask for two or three screenshots of the screens they use most. They should hide private details first.
@@ -27,12 +27,13 @@ Cover these, skipping what you already know:
 1. The one thing the app must do. What do they open it for most often?
 2. Who uses it: only them, or family too?
 3. Which phone and computers do they have?
-4. What information goes in, and how: typing, photo, a file, another service?
-5. Must it do something while nobody is looking at it, such as a reminder?
-6. Must it work outside the house, or without internet?
-7. How private is the information?
-8. What do they pay now, and when does it renew? Only if they are replacing an app.
-9. What should the app be called, and what is its icon? Ask this early, because it makes the app theirs.
+4. Which country are they in? Ask this early if the app needs an outside service, and say why: "Some services are not offered in every country, so this tells me which ones you can use."
+5. What information goes in, and how: typing, photo, a file, another service?
+6. Must it do something while nobody is looking at it, such as a reminder?
+7. Must it work outside the house, or without internet?
+8. How private is the information?
+9. What do they pay now, and when does it renew? Only if they are replacing an app.
+10. What should the app be called, and what is its icon? Ask this early, because it makes the app theirs.
 
 Everything beyond the one main thing goes on a "Next" list. Say so kindly.
 
@@ -53,6 +54,12 @@ Give this before they create any account. Check facts on official pages first.
 2. Typing or photographing the information. Often this is ten seconds a day.
 3. Reading the pages through their own signed-in browser. Only what they can already see, slowly. First read the service's rules. If the rules forbid it or their account could be restricted, say so plainly and let them decide. Stop at a CAPTCHA or a block. Never work around it. This suits the laptop path. It breaks when the site changes, so tell them that too.
 
+**When the app needs an outside service**, such as an AI that reads photos or a map:
+1. Check the official pages for the price, the free limits, the countries, what happens to their information, and whether the rules allow this kind of app.
+2. Show the free option first. Then show a paid one, and one that runs on their own computer if it is realistic. For each, give the cost each month for their real use, any payment to start, and what happens to their information, in one line each.
+3. Recommend the free option when its rules allow the app and the information is not sensitive. Recommend the paid one only with a clear reason. If the rules are unclear, say so.
+4. If they choose a paid one, tell them the smallest payment, whether it can be refunded and how to turn off automatic payments. They pay only after they approve the plan.
+
 **Check the home they chose:**
 
 | | Old laptop | Cloud |
@@ -65,21 +72,35 @@ If the other home fits better, explain why in two sentences and let them choose.
 
 ## 4. Mock-ups
 
-Make one page, `mockups.html`, with three clickable versions of the main screen, sized for a phone. Label them A, B and C. Use realistic made-up information in their language.
+Make one page, `mockups.html`, with at least three clickable versions of the app, sized for a phone. Label them A, B and C. Use realistic made-up information in their language.
 
-Make them really different: how the screen is organised, not only the colours. Ask what they like from each. Make the mix, show it, and repeat until they like it. Two rounds are usually enough.
+**High fidelity from the first round.** Each one should look like a finished app they could download today: real photos that are free to use where the app shows photos, finished icons, type, colours and spacing, and the main task working from start to end. No grey boxes, wireframes or placeholder text.
+
+**At least three different design styles.** Each has its own mood, colours, type and way of organising the screen, such as calm and clean, dark and photo-led, or bright and playful. The same style with the parts moved around does not count. Give each style a short name. Look at every screen yourself at phone size and fix what is broken before you show them.
+
+Ask what they like from each. Make the mix, show it, and repeat until they like it. Two rounds are usually enough.
 
 ## 5. The plan
 
-Write `plan.html`. One page, no technical words:
+Write `plan.html`. One page, no technical words. Its only goal at this stage is their approval, and it must not feel like a list of homework.
+
+**Start with a clear box at the top**, before everything else, that says in their language:
+- "You have one thing to do now: check that this is the app you want."
+- "Then go back to the chat and say yes, or tell me what to change."
+- "You don't need to do anything else on this page. When we start, I will walk you through every step, one at a time."
+
+Then, in this order:
 
 - The app's name and icon, and what it does in one sentence
 - A normal day with it, in three or four steps
 - The approved mock-up
 - **In the first version**, and **Next**
 - Where it lives and what that means for them
-- **My jobs:** each thing only they can do, how long it takes and why it is needed
-- **The AI's jobs**, including what you could do if they allow browser control
 - What it costs each month, and what could go wrong
+- **What happens after you say yes:** the steps in order
+  - **The AI's jobs** first, including what you could do if they allow browser control
+  - **Your jobs, later and with my help:** each thing only they can do, what it is in everyday words, why it is needed and how long it takes. Mark each one "Not now. I will guide you." No clicks, links or tick boxes here, because those come in the chat when it is time.
 
-Ask: "Is this the app you want?" Record the yes in `APP.md`. From here the page is also the progress board: tick jobs off as they are finished.
+In the chat, repeat that the only thing to do now is approve the plan, and that you will guide them through the rest. Ask: "Is this the app you want?" Record the yes in `APP.md`.
+
+After the yes, the page becomes the progress board. Change the box at the top to show what is finished and the **one** next step. Tick jobs off as they are finished.

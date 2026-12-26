@@ -13,6 +13,10 @@ Easiest: open an empty folder in Claude Code or Codex and paste the prompt that 
 
 Or copy `skills/build-my-app`, with its `references` folder, into `.claude/skills/` (Claude Code) or `.agents/skills/` (Codex) in your project.
 
+## Feedback
+
+Tell me what you built or where you got stuck: [@walidsagents](https://www.instagram.com/walidsagents/) on Instagram. Do not include keys or private information.
+
 ## Licence
 
 Code, skill and guide text: MIT. The pictures in `docs/assets/img` are not covered by the MIT licence. Brand marks belong to their owners and come from Simple Icons (CC0); other icons are from Lucide (ISC).
