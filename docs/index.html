@@ -1,1 +1,50 @@
-<!doctype html><html lang="ar"><meta charset="utf-8"><!-- draft: remove this line at launch --><meta name="robots" content="noindex"><title>ما تدفعش · Stop paying. Build it.</title><script>try{if(localStorage.getItem('build-lang')==='en')location.replace('en/');else location.replace('ar/')}catch{location.replace('ar/')}</script><noscript><meta http-equiv="refresh" content="0;url=ar/"></noscript><a href="ar/">العربية</a> · <a href="en/">English</a></html>
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ما تدفعش. اعمله بنفسك. · Stop paying. Build it.</title>
+<meta name="description" content="دليل خطوة بخطوة تعمل بيه الـ app بتاعك بالـ AI. A step-by-step guide to build your own app with AI.">
+<!-- draft: remove this line at launch --><meta name="robots" content="noindex">
+<meta name="theme-color" content="#0c131d">
+<link rel="alternate" hreflang="ar" href="ar/">
+<link rel="alternate" hreflang="en" href="en/">
+<script>
+// returning visitors go straight to their language; ?choose shows this page again
+try{const l=localStorage.getItem('build-lang');if(!/[?&]choose\b/.test(location.search)&&(l==='ar'||l==='en'))location.replace(l+'/'+location.hash)}catch{}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700;800&amp;family=Handjet:wght@500&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/guide.css">
+<style>
+body{min-height:100dvh;display:grid;place-items:center;padding:24px 18px 40px;text-align:center}
+main{width:100%;max-width:560px}
+.scene{width:min(84%,340px);margin:0 auto 22px}
+h1{margin:0;font-size:clamp(42px,12vw,68px)}
+.en{direction:ltr;margin:12px 0 0;font-size:clamp(22px,6vw,30px);font-weight:700;color:var(--ink-2)}
+.q{margin:34px 0 14px;color:#fff;font-weight:600}.q span{display:block;font-weight:400;font-size:15px;color:var(--ink-3)}
+nav{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+nav a{--t:var(--mint);display:grid;gap:2px;align-content:center;min-height:104px;text-decoration:none;color:#fff;font-size:24px;font-weight:700}
+nav a+a{--t:var(--deep)}
+nav small{font-size:14px;font-weight:400;color:var(--ink-2)}
+nav a:hover{background-color:color-mix(in srgb,var(--t) 20%,transparent)}
+</style>
+</head>
+<body>
+<main>
+<div class="scene" aria-hidden="true">
+<img class="note" src="assets/img/note.webp" alt=""><img class="note b" src="assets/img/note.webp" alt="">
+<img class="lap" src="assets/img/laptop-awake.webp" alt="" width="1080" height="766">
+<div class="toy"><img src="assets/img/mascot-happy.webp" alt="" width="444" height="616"><img src="assets/img/mascot-blink.webp" alt="" width="444" height="616"></div>
+</div>
+<h1><span>ما تدفعش.</span> <b>اعمله بنفسك.</b></h1>
+<p class="en" lang="en">Stop paying. Build it.</p>
+<p class="q">اختار اللغة<span lang="en" dir="ltr">Choose your language</span></p>
+<nav aria-label="Language">
+<a class="sheet" href="ar/" lang="ar" hreflang="ar">العربية<small>الدليل بالعربي</small></a>
+<a class="sheet" href="en/" lang="en" hreflang="en" dir="ltr">English<small>Guide in English</small></a>
+</nav>
+</main>
+</body>
+</html>
