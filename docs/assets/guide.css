@@ -1,7 +1,7 @@
 /* The look of video 06: a night sky, flat sheets of projected light, pixel numerals.
    Mint is the laptop, blue is the cloud, pink is what you pay, clay is your idea. */
 :root{color-scheme:dark;--sky:#0c131d;--sky-2:#141e2c;--ink:#fff;--ink-2:#c2cede;--ink-3:#93a3b9;
-  --ice:#b9dcff;--mint:#59f0b8;--deep:#7db8ff;--pink:#ff5a9c;--clay:#ff8a5c;--t:var(--ice)}
+  --ice:#b9dcff;--mint:#59f0b8;--deep:#7db8ff;--pink:#ff5a9c;--clay:#ff8a5c;--t:var(--ice);--path:var(--ice)}
 [data-home=laptop]{--path:var(--mint)}[data-home=cloud]{--path:var(--deep)}
 *{box-sizing:border-box;min-width:0}
 html{background:var(--sky);-webkit-text-size-adjust:100%}
@@ -69,6 +69,16 @@ label{display:block;margin:22px 0 8px;font-weight:600;color:#fff}
 textarea{display:block;width:100%;min-height:112px;resize:vertical;padding:16px 18px;font:inherit;color:#fff;border:1.5px solid color-mix(in srgb,var(--clay) 70%,transparent);border-radius:22px;background:color-mix(in srgb,var(--clay) 7%,transparent)}
 textarea::placeholder{color:var(--ink-3);opacity:1}
 
+textarea[readonly]{resize:none;border-color:var(--clay);background:color-mix(in srgb,var(--clay) 18%,transparent)}
+.lock>button,.go{min-height:52px;padding:12px 26px;border:0;border-radius:16px;background:var(--clay);color:#1d0a02;font-weight:700}
+.lock>button:disabled{background:color-mix(in srgb,var(--clay) 22%,transparent);color:var(--ink-3);cursor:not-allowed}
+.lock{margin:18px 0 26px}
+.locked:empty{display:none}
+.locked p{margin:0 0 14px}
+.go{display:inline-block;text-decoration:none;margin-inline-end:18px}
+.link{border:0;padding:12px 0;background:none;color:var(--ice);text-decoration:underline;text-underline-offset:4px}
+.pick button:disabled{cursor:default;opacity:.45}.pick button[aria-pressed=true]:disabled,#ideas button.on:disabled{opacity:1}
+
 /* the two paths */
 .homes{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:20px 0 26px}
 .homes button{--t:var(--mint);position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:4px;padding:16px 16px 18px;text-align:start;overflow:clip;border:1.5px solid color-mix(in srgb,var(--t) 34%,transparent);border-radius:22px;background:transparent;transition:border-color .3s,background-color .3s}
@@ -128,14 +138,20 @@ th span{font:500 26px/.8 Handjet,monospace;color:var(--c);margin-inline-end:7px;
 .thread h3::before{content:"";position:absolute;inset-inline-start:-44px;top:4px;width:25px;height:25px;border-radius:7px;border:2px solid var(--path);background:var(--sky)}
 .thread h3::after{content:"";position:absolute;inset-inline-start:-37px;top:11px;width:11px;height:11px;border-radius:2px;background:var(--path)}
 
+.habit{--t:var(--path);margin:16px 0;padding:14px 18px 8px}
+.habit span{font:500 22px/1 Handjet,monospace;color:var(--t)}
+.habit p{margin:8px 0}
+[dir=rtl] .habit span{font:600 15px/1.4 Alexandria,sans-serif}
+.turn{margin-top:96px;padding:34px 0 0;border-top:3px solid var(--ice);text-align:center}
+.turn h2{margin:0;font-size:clamp(28px,7.2vw,42px);line-height:1.18}
+.move{--t:var(--clay);margin:26px 0 12px;padding:16px 20px 22px}.move .go{margin:8px 0 0}
+.picked{margin:0 0 14px}.picked .go{margin-top:6px}
+#miss:empty{display:none}#miss{margin:14px 0 0;color:#fff;font-weight:600}
+.lang{display:inline-block;margin-bottom:20px;padding:8px 0}
+[dir=rtl] h1{letter-spacing:0;line-height:1.25}
+.stuck h2{margin:0 0 22px;font-size:clamp(28px,7.2vw,42px);line-height:1.18}
 .stuck{display:grid;grid-template-columns:1fr auto;align-items:end;gap:8px}
 .stuck img{width:clamp(104px,24vw,150px);margin-bottom:-16px;animation:hover 7s ease-in-out infinite}
-@media(max-width:520px){.stuck .head{grid-template-columns:1fr;gap:18px}}
-
-.five{display:grid;gap:14px 34px;margin-top:10px}
-@media(min-width:820px){.five{grid-template-columns:1fr 1fr}.five>:last-child{grid-column:1/-1}.five>div{display:flex;flex-direction:column}.five .prompt{flex:1}}
-.five h3{margin-top:22px}
-.five .prompt pre{padding-bottom:16px}
 
 details{border-top:1px solid color-mix(in srgb,var(--ice) 24%,transparent)}
 details:last-of-type{border-bottom:1px solid color-mix(in srgb,var(--ice) 24%,transparent)}

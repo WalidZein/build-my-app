@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-app="claude" data-home="laptop">
+<html lang="en" data-app="claude">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -7,6 +7,7 @@
 <meta name="description" content="Turn an app you pay for, or an idea you have, into your own web app. The AI writes the code.">
 <!-- draft: remove this line at launch --><meta name="robots" content="noindex">
 <meta name="theme-color" content="#0c131d">
+<link rel="alternate" hreflang="ar" href="../ar/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700;800&amp;family=Handjet:wght@500&amp;display=swap" rel="stylesheet">
@@ -19,26 +20,26 @@
 <img class="lap" src="../assets/img/laptop-awake.webp" alt="" width="1080" height="766">
 <div class="toy"><img src="../assets/img/mascot-happy.webp" alt="" width="444" height="616"><img src="../assets/img/mascot-blink.webp" alt="" width="444" height="616"></div>
 </div>
-<div><h1><span>Stop <s>paying</s>.</span> <b>Build it.</b></h1>
-<p>Turn an app you pay for, or an idea you have, into your own web app. You bring the idea. The AI writes the code and tells you, one step at a time, what it needs from you.</p>
-<p><strong>At the end:</strong> a small app that works, on your phone's home screen, with your own information in it.</p></div>
+<div><a class="lang" href="../ar/" lang="ar" hreflang="ar">العربية</a><h1><span>Stop <s>paying</s>.</span> <b>Build it.</b></h1>
+<p>The robot that sent you this guide is an app I built with AI. Now let's build yours. You say what you want, and the AI writes the code.</p>
+<p><strong>This guide ends with one message</strong> to paste into Claude or ChatGPT. From there, the AI walks you through it until your app is on your phone.</p></div>
 </div></header>
 <main class="wrap">
 <section class="need">
 <h3>You need</h3>
 <ul>
-<li>A computer: Windows 10 or later, or a Mac with macOS 13.5 or later. A phone alone is not enough.</li>
+<li>A computer: Windows 10 or later, or a Mac with macOS 13.5 or later (macOS 14 for ChatGPT). You can start on your phone and move to the computer in step 3.</li>
 <li>A paid plan for Claude (Pro) or ChatGPT (Plus). Each is $20 a month. One subscription to replace the others.</li>
 </ul>
 <p class="mut">ChatGPT's free plan may let you try, but its limits are small. The free Claude plan cannot build apps this way.</p>
 
 </section>
-<section class="part"><div class="head"><div class="n" aria-hidden="true">1</div><h2><span class="vh">1. </span>What will you build?</h2></div>
+<section class="part" id="idea-step"><div class="head"><div class="n" aria-hidden="true">1</div><h2><span class="vh">1. </span>What will you build?</h2></div>
 <div class="pick" data-set="start" role="group" aria-label="Starting point">
-<button data-v="pay">I pay for an app</button><button data-v="idea">I have an idea</button><button data-v="ideas">Give me ideas</button>
+<button data-v="pay">Replace a subscription</button><button data-v="idea">Build my own idea</button><button data-v="ideas">Give me ideas</button>
 </div>
 <div data-if="ideas">
-<p>Choose one. You can change every detail later.</p>
+<p>Choose one. You can edit it below.</p>
 <div class="pick" id="ideas">
 <button data-t="An expenses app for me and my family: add a purchase in seconds and see where the money goes each month.">Expenses</button>
 <button data-t="An app for my gam3eya and loans: who paid, who is next and who owes what.">Gam3eya and loans</button>
@@ -53,17 +54,45 @@
 <label for="idea" id="ideaLabel"></label>
 <textarea id="idea"></textarea>
 <p class="mut">A rough sentence is fine. The AI will ask you about the rest.</p>
+<div class="lock"><button id="lock">Lock in my idea</button>
+<div class="locked" id="locked" role="status"></div></div>
 </div>
 <details><summary>Can it be an iPhone app?</summary>
 <p>Build a web app and add it to your home screen. It gets an icon and opens like an app. A real iPhone app needs a Mac, and putting it in the App Store costs $99 a year.</p></details>
 
 </section>
-<section class="part"><div class="head"><div class="n" aria-hidden="true">2</div><h2><span class="vh">2. </span>Where will it live?</h2></div>
-<p>An app needs a computer that is always on. Do you have an old laptop that you can leave plugged in?</p>
+<section class="part" id="how"><div class="head"><div class="n" aria-hidden="true">2</div><h2><span class="vh">2. </span>How we will build it</h2></div>
+<p><strong>Just read this part.</strong> It takes two minutes and shows you what is coming. You start setting things up in step 3.</p>
+<div class="thread"><h3>Dream it</h3>
+<p>The AI looks into your idea and tells you honestly if it can work. Then it asks you one question at a time, each with a suggested answer, so you can just say "yes". You see at least three designs in different styles.</p>
+<div class="habit sheet"><span>Building with AI</span><p><strong>Research first.</strong> The AI makes fewer things up.</p><p><strong>Ask for options, then mix.</strong> "The layout from A with the colours from C" is a great answer.</p><p><strong>Plan before you build.</strong> Changing a plan takes a minute. Changing a finished app takes much longer.</p></div>
+<p><strong>You get:</strong> a one-page plan to check. Nothing is built until you say yes.</p>
+<h3>Build it</h3>
+<p>The AI builds one small piece at a time and shows you an early look. You try it and say what you want to change.</p>
+<div class="habit sheet"><span>Building with AI</span><p><strong>Build, test, fix, repeat.</strong> A second AI uses your app like a person and reports the problems. The first one fixes them.</p></div>
+<p><strong>You get:</strong> an app that you can open and use.</p>
+<h3>Give it a home</h3>
+<p>Your app moves to a place that is always on: an old laptop at your house, or the cloud. You choose in step 3.</p>
+<p><strong>You get:</strong> your app on your phone's home screen, and automatic backups.</p>
+<h3>Live with it</h3>
+<p>Use the app for a week. If it replaces a subscription, keep the old one until your app has done the job. Then cancel it.</p>
+<div class="habit sheet"><span>Building with AI</span><p><strong>Learn from real use.</strong> Real life finds what no test finds. Send a screenshot and say what you expected.</p></div>
+<p><strong>You get:</strong> a card that shows what you built, and what you save each year if you replaced a subscription.</p>
+</div>
+
+
+</section>
+<div class="turn" id="setup"><h2>Now let's set it up</h2><p>Three steps, then the AI takes over.</p>
+<div class="move sheet"><p><strong>On your phone? Move to your computer now.</strong> Send yourself this link and open it there. Your idea comes with it.</p><button class="go" id="link">Copy my link</button></div>
+<p class="mut">Already on your computer? Keep going.</p></div>
+<section class="part" id="home-step"><div class="head"><div class="n" aria-hidden="true">3</div><h2><span class="vh">3. </span>Where will it live?</h2></div>
+<p>An app needs a computer that is always on. Do you have an old laptop that you can leave plugged in? <strong>Tap your answer.</strong></p>
 <div class="homes" data-set="home" role="group" aria-label="Where the app lives">
 <button data-v="laptop"><i aria-hidden="true">1</i><span class="pic"><img class="off" src="../assets/img/laptop-asleep.webp" alt=""><img class="on" src="../assets/img/laptop-awake.webp" alt=""></span><b>Yes: old laptop</b></button>
 <button data-v="cloud"><i aria-hidden="true">2</i><span class="pic"><img class="cl" src="../assets/img/cloud.webp" alt=""></span><b>No: cloud</b></button>
 </div>
+<div data-if="laptop cloud" class="picked"><p><strong>Got it.</strong> <span data-if="laptop">Build on your main computer. At the end, the AI helps you move the app to the old laptop. Everyone who uses the app needs Tailscale, which is free for personal use.</span><span data-if="cloud">Your app will have a login, and strangers cannot sign up. The AI helps you open the free accounts later.</span></p><a class="go" href="#ready">Continue</a></div>
+<p class="mut">Only have one laptop? "Old laptop" works if yours can stay on at home. If not, choose cloud.</p>
 <div class="shoot"><div class="sheet"><table>
 <tr><td></td><th><span aria-hidden="true">1</span>Old laptop</th><th><span aria-hidden="true">2</span>Cloud</th></tr>
 <tr><th>Where does the app live?</th><td><img src="../assets/img/marks/laptop.svg" alt="">On your laptop</td><td><img src="../assets/img/marks/vercel.svg" alt="">Vercel, your laptop in the cloud</td></tr>
@@ -72,11 +101,11 @@
 <tr><th>Cost for personal use</th><td>Free, plus electricity</td><td>Free, with limits</td></tr>
 <tr><th>Watch for</th><td>If the laptop turns off, the app stops</td><td>If you do not use it for about a week, it can pause until you resume it</td></tr>
 </table></div></div>
-<p data-if="laptop">Build on your main computer. The AI helps you move the app to the old laptop at the end. If you have only one laptop, build and keep the app there.</p>
 <p>Not sure? Choose one. The AI checks your choice and tells you if the other is better for your idea.</p>
 
 </section>
-<section class="part"><div class="head"><div class="n" aria-hidden="true">3</div><h2><span class="vh">3. </span>Get your AI ready</h2></div>
+<section class="part" id="ready"><div class="head"><div class="n" aria-hidden="true">4</div><h2><span class="vh">4. </span>Get your AI ready</h2></div>
+<p>Choose the one you already pay for. If you have neither, pick one. Both work, and you only need one.</p>
 <div class="pick" data-set="app" role="group" aria-label="AI app">
 <button data-v="claude">Claude</button><button data-v="gpt">ChatGPT</button>
 </div>
@@ -85,78 +114,39 @@
 <p>Get the Pro plan at <a href="https://claude.ai/upgrade">claude.ai/upgrade</a>. Then install the desktop app from <a href="https://claude.ai/download">claude.ai/download</a> and sign in.</p>
 </div>
 <div data-if="gpt">
-<p>Get the Plus plan at <a href="https://chatgpt.com">chatgpt.com</a>. Then install the desktop app from <a href="https://chatgpt.com/download">chatgpt.com/download</a> and sign in. On a Mac it needs macOS 14 or later. From 15 January 2027 it also needs an Apple chip (M1 or later).</p>
+<p><strong>On a Mac? Check first.</strong> ChatGPT needs macOS 14 or later, and from 15 January 2027 it needs an Apple chip (M1 or later). If your Mac is older, choose Claude.</p>
+<p>Get the Plus plan at <a href="https://chatgpt.com">chatgpt.com</a>. Then install the desktop app from <a href="https://chatgpt.com/download">chatgpt.com/download</a> and sign in.</p>
 </div>
 <div data-if="claude"><figure><div class="img"><img src="../assets/img/download-claude.jpg" alt="The Claude download page, with Download buttons for macOS and Windows" loading="lazy" width="1600" height="1000"><i style="--x:50.5%;--y:47.9%">1</i><i style="--x:50.5%;--y:56.6%">2</i></div><ol><li><i>1</i>Mac</li><li><i>2</i>Windows</li></ol></figure></div>
 <div data-if="gpt"><figure><div class="img"><img src="../assets/img/download-chatgpt.jpg" alt="The ChatGPT download page, with the Download for macOS button" loading="lazy" width="1280" height="800"><i style="--x:50%;--y:57.5%">1</i></div><ol><li><i>1</i>Download for macOS</li></ol></figure></div>
 <h3>Make an empty folder</h3>
-<p>Give it a simple name, for example <strong>Documents › my-app</strong>. The app will be built inside it.</p>
+<p>Open Documents on your computer and make a new folder called <strong>my-app</strong>. Leave it empty. The app will be built inside it.</p>
 <h3>Open the folder in the app</h3>
 <p data-if="claude">Select the Code icon at the top left. Start a new session, make sure that Local is selected, and choose your folder. If the app asks, select Trust workspace.</p>
 <p data-if="gpt">Select Codex at the top left. Make sure that This computer is selected, then choose your folder.</p>
 <div data-if="claude"><figure><div class="img"><img src="../assets/img/claude-code.jpg" alt="The Claude app in Code with a folder open: the Code icon, the folder, Local and the message box" loading="lazy" width="1200" height="800"><i style="--x:21.7%;--y:10%">1</i><i style="--x:33%;--y:59.5%">2</i><i style="--x:56.3%;--y:59.5%">3</i><i style="--x:62%;--y:48%">4</i></div><ol><li><i>1</i>Code</li><li><i>2</i>Your folder</li><li><i>3</i>Local</li><li><i>4</i>Message box</li></ol></figure></div>
 <div data-if="gpt"><figure><div class="img"><img src="../assets/img/codex.jpg" alt="Codex with a folder open: This computer, the folder button and the message box" loading="lazy" width="1280" height="820"><i style="--x:37.9%;--y:79.3%">1</i><i style="--x:47.7%;--y:79.3%">2</i><i style="--x:60%;--y:89%">3</i></div><ol><li><i>1</i>This computer</li><li><i>2</i>Your folder</li><li><i>3</i>Message box</li></ol></figure></div>
-<h3>Optional: let the AI click for you</h3>
-<p>Later, some websites need settings changed. The AI can do the clicking in your browser while you watch. You still type passwords, enter SMS codes and approve payments yourself.</p>
-<p data-if="claude">Install the Claude in Chrome extension and sign in with the same account.</p>
-<p data-if="gpt">Install the ChatGPT browser extension, or turn on computer use in the app's settings if it is available in your country.</p>
-<p>No extension? The AI gives you the clicks in writing.</p>
 
 </section>
-<section class="part"><div class="head"><div class="n" aria-hidden="true">4</div><h2><span class="vh">4. </span>Paste your prompt</h2></div>
-<p>This is made from your choices above. Copy it, paste it into the message box and send it.</p>
+<section class="part"><div class="head"><div class="n" aria-hidden="true">5</div><h2><span class="vh">5. </span>Paste your prompt</h2></div>
+<p>This is made from your choices. <span data-if="claude">Copy it, go back to Claude Code with your my-app folder open, paste it and send it.</span><span data-if="gpt">Copy it, go back to Codex with your my-app folder open, paste it and send it.</span></p>
 <div class="prompt sheet main"><header><strong id="pname"></strong><button data-copy="main">Copy</button></header><pre id="main"></pre></div>
+<p id="miss" role="alert"></p>
 <div class="into" aria-hidden="true"><div class="orb"><img class="c" src="../assets/img/marks/claude.svg" alt=""><img class="g" src="../assets/img/marks/openai.svg" alt=""></div></div>
 <p><strong>What you should see:</strong> the AI installs its instructions, looks into your idea, then asks its first question. If it asks for permission to run something, read what it says first. If you do not understand it, ask "What does this do?"</p>
-<p>From here, the AI leads.</p>
+<p><strong>That is it. From here, the AI leads.</strong> You can leave this page and come back only if you need help.</p>
 
 </section>
-<section class="part"><div class="head"><div class="n" aria-hidden="true">5</div><h2><span class="vh">5. </span>What happens next</h2></div>
-<div class="thread"><h3>Dream it</h3>
-<p>The AI does some research, then asks one question at a time. Each question comes with a suggested answer, so you can just say "yes". It tells you honestly if your idea can work, or what to change. You see at least three designs in different styles, and mix the parts you like.</p>
-<p><strong>You get:</strong> a one-page plan. All you do here is check it and say yes. It also lists your later jobs, and the AI walks you through each one when it is time. Nothing is built until you say yes.</p>
-<h3>Build it</h3>
-<p>The AI builds one small piece at a time. A second AI uses the app like a person and looks for problems. The first one fixes them.</p>
-<p><strong>You get:</strong> an app that you can open and try.</p>
-<h3>Give it a home</h3>
-<p data-if="laptop">The app moves to your old laptop. You will create two free accounts: GitHub, to keep a private copy of the app and carry it across, and Tailscale, to open it from your phone. Everyone who uses the app needs Tailscale too.</p>
-<p data-if="cloud">The app goes online. You will need three free accounts: Supabase, which the AI asks for while it builds, then GitHub and Vercel. The app has a login, and strangers cannot sign up.</p>
-<p><strong>You get:</strong> your app on your phone's home screen, and automatic backups.</p>
-<h3>Live with it</h3>
-<p>Use it for a week. When something is wrong, send a screenshot and say what you expected. Keep your old subscription until the app has done the job for a week. Then cancel it.</p>
-<p><strong>You get:</strong> a card that shows what you built, and what you save each year if you replaced a subscription.</p></div>
-
-</section>
-<section class="part"><div class="stuck"><div class="head"><div class="n" aria-hidden="true">6</div><h2><span class="vh">6. </span>When you are stuck</h2></div><img src="../assets/img/mascot-shrug.webp" alt="" width="444" height="616"></div>
-<div class="prompt sheet"><header><strong>Come back another day</strong><button data-copy="cont">Copy</button></header><pre id="cont">Continue building my app. Read APP.md, tell me where we stopped, and give me the next step.</pre></div>
+<section class="part"><div class="stuck"><h2>Need help later?</h2><img src="../assets/img/mascot-shrug.webp" alt="" width="444" height="616"></div>
+<details><summary>I got stuck</summary><p>Copy the message that fits and send it to the AI.</p><div class="prompt sheet"><header><strong>Come back another day</strong><button data-copy="cont">Copy</button></header><pre id="cont">Continue building my app. Read APP.md, tell me where we stopped, and give me the next step.</pre></div>
 <div class="prompt sheet"><header><strong>I do not understand</strong><button data-copy="simple">Copy</button></header><pre id="simple">I did not understand that. Explain it like I have never done this before. Tell me the one thing I need to do now and what I should see after it.</pre></div>
 <div class="prompt sheet"><header><strong>Something is broken</strong><button data-copy="fix">Copy</button></header><pre id="fix">Something is wrong. I attached a screenshot.
 I did: [what you did]
 I expected: [what should happen]
 Find the cause, fix it, then test it again like a real person would.</pre></div>
 <p class="mut">If you reach your plan's limit, wait until it resets and send the first message above. Your work is saved in the folder.</p>
-<p><strong>Still stuck?</strong> If the AI has tried three times, send me a message on Instagram: <a href="https://www.instagram.com/walidsagents/">@walidsagents</a>. Say what you are building, where it stopped and what you tried. Hide keys and private information in your screenshots. I read these and use them to improve the guide.</p>
-
-</section>
-<section class="part"><div class="head"><div class="n" aria-hidden="true">7</div><h2><span class="vh">7. </span>How to build with AI</h2></div>
-<p>The same five ideas work for any project.</p>
-<div class="five"><div><h3>Research first</h3>
-<p>Ask the AI to look before it answers. It makes fewer things up.</p>
-<div class="prompt sheet"><header><strong>Try it</strong><button data-copy="t1">Copy</button></header><pre id="t1">Before you suggest anything, research how others solve this. Show me what you found and where. Separate facts from guesses.</pre></div></div>
-<div><h3>Plan before you build</h3>
-<p>A change to a plan takes a minute. A change to a finished app takes much longer.</p>
-<div class="prompt sheet"><header><strong>Try it</strong><button data-copy="t2">Copy</button></header><pre id="t2">Do not build yet. Ask me one question at a time, with your suggested answer, until we both understand the plan. Then write it on one page for me to approve.</pre></div></div>
-<div><h3>Ask for options, then mix</h3>
-<p>It is easier to choose than to describe. "The layout from A with the colours from C" is a great answer.</p>
-<div class="prompt sheet"><header><strong>Try it</strong><button data-copy="t3">Copy</button></header><pre id="t3">Show me three very different versions on one page, labelled A, B and C. I will tell you which parts I like from each. Then mix them.</pre></div></div>
-<div><h3>Build, test, fix, repeat</h3>
-<p>Do not let the builder be the only one who checks the work.</p>
-<div class="prompt sheet"><header><strong>Try it</strong><button data-copy="t4">Copy</button></header><pre id="t4">Build one small piece. Then ask a second agent to use it like a real person and report every problem. Fix them and test again, up to three times.</pre></div></div>
-<div><h3>Learn from real use</h3>
-<p>Use it in real life. You will find things that no test finds.</p></div>
-</div>
-</section>
-<section class="part"><h2>Good to know</h2>
+<p><strong>Still stuck?</strong> If the AI has tried three times, send me a message on Instagram: <a href="https://www.instagram.com/walidsagents/">@walidsagents</a>. Say what you are building, where it stopped and what you tried. Hide keys and private information in your screenshots. I read these and use them to improve the guide.</p></details>
+<details><summary>Use these habits in other projects</summary><p>You do not need these for this app. The AI already works this way.</p><div class="prompt sheet"><header><strong>Research first</strong><button data-copy="t1">Copy</button></header><pre id="t1">Before you suggest anything, research how others solve this. Show me what you found and where. Separate facts from guesses.</pre></div><div class="prompt sheet"><header><strong>Plan before you build</strong><button data-copy="t2">Copy</button></header><pre id="t2">Do not build yet. Ask me one question at a time, with your suggested answer, until we both understand the plan. Then write it on one page for me to approve.</pre></div><div class="prompt sheet"><header><strong>Ask for options, then mix</strong><button data-copy="t3">Copy</button></header><pre id="t3">Show me three very different versions on one page, labelled A, B and C. I will tell you which parts I like from each. Then mix them.</pre></div><div class="prompt sheet"><header><strong>Build, test, fix, repeat</strong><button data-copy="t4">Copy</button></header><pre id="t4">Build one small piece. Then ask a second agent to use it like a real person and report every problem. Fix them and test again, up to three times.</pre></div></details>
 <details><summary>What should I not build?</summary><p>Avoid apps that take payments or keep other people's sensitive information. The AI will tell you, and suggest something close that is safe.</p></details>
 <details><summary>Can I use it for my business?</summary><p>The free Vercel and Tailscale plans are for personal use. Tell the AI that it is for work, and it will show you the cost first.</p></details>
 <details><summary>Can the AI connect to any website?</summary><p>No. Some services do not allow it. The AI looks for another way and tells you if there is a risk to your account.</p></details>

@@ -4,7 +4,7 @@
 
 A guide and a skill that help someone who does not write code turn an app they pay for, or an idea, into their own web app with **Claude** or **ChatGPT (Codex)**.
 
-- **Guide:** https://walidzein.github.io/build-my-app/en/
+- **Guide:** [العربية](https://walidzein.github.io/build-my-app/ar/) · [English](https://walidzein.github.io/build-my-app/en/)
 - **Skill:** [`skills/build-my-app`](skills/build-my-app/SKILL.md)
 
 ## Install the skill

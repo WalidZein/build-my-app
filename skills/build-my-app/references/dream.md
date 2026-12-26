@@ -4,7 +4,7 @@ The goal is one plan you both understand the same way.
 
 ## 1. Research
 
-Start from what they wrote. Work out which case it is. The prompt comes from a page with buttons, so its first words can be wrong. If it says they pay for an app but describes an idea, or the other way round, follow the description, and check it in your first question.
+Start from what they wrote. Work out which case it is. The prompt comes from a page with buttons, so its first words can be wrong. If it says they want to replace a subscription but describes an idea, or the other way round, follow the description, and check it in your first question.
 
 **An app they pay for**
 - Ask for two or three screenshots of the screens they use most. They should hide private details first.
